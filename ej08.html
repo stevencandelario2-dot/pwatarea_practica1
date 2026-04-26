@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Ejercicio 8: Diseño Responsivo</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #ecf0f1; 
+        }
+        
+        /* Estilos base (para escritorio) */
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-align: center;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+            color: #f1c40f;
+        }
+
+        .contenido { padding: 20px; text-align: center; color: #333; }
+        
+        section {
+            margin: 40px auto;
+            padding: 30px;
+            max-width: 700px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .volver { display: block; margin-top: 40px; text-align: center; color: #2980b9; font-weight: bold; text-decoration: none;}
+
+        /* --- MEDIA QUERIES PARA DISEÑO RESPONSIVO (MÓVILES) --- */
+        @media screen and (max-width: 600px) {
+            nav {
+                flex-direction: column; /* Apila los enlaces uno debajo del otro */
+            }
+            nav a {
+                padding: 12px;
+                border-bottom: 1px solid #34495e; /* Separador entre enlaces */
+            }
+            section {
+                padding: 15px; /* Menos espacio interior en celulares */
+                margin: 20px auto;
+            }
+            h1 {
+                font-size: 24px; /* Letra más pequeña para que quepa bien */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#perfil">Perfil Profesional</a>
+        <a href="#pasiones">Pasiones e Intereses</a>
+        <a href="https://www.linkedin.com" target="_blank">Mi LinkedIn</a>
+    </nav>
+
+    <div class="contenido">
+        <h1>Diseño Responsivo (Mobile Friendly)</h1>
+        <p>Para probar que funciona: Abre esta página en tu navegador de la computadora y achica la ventana desde un borde haciéndola bien angosta. ¡Verás cómo el menú azul de arriba cambia automáticamente para adaptarse a la pantalla!</p>
+
+        <section id="perfil">
+            <h2>Perfil Profesional</h2>
+            <p>Sección detallando la experiencia laboral y conocimientos adquiridos.</p>
+        </section>
+
+        <section id="pasiones">
+            <h2>Pasiones e Intereses</h2>
+            <p>Sección detallando los proyectos de desarrollo en motores gráficos y análisis de datos.</p>
+        </section>
+
+        <a href="index.html" class="volver">← Volver al menú</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6: Diseño de Caja</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 50px;
+            background-color: #fdfdfd;
+        }
+
+        /* Estilos de la caja solicitada */
+        .caja-personalizada {
+            width: 400px;
+            margin: 0 auto; /* Centra la caja en la pantalla */
+            padding: 40px 20px;
+            background-color: #e8f8f5; /* Fondo coloreado (verde agua claro) */
+            border: 4px solid #1abc9c; /* Borde de la caja */
+            border-radius: 12px;
+            text-align: center; /* Coloca el texto en el centro de la caja */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .caja-personalizada h2 {
+            color: #16a085;
+            margin-top: 0;
+        }
+
+        .caja-personalizada p {
+            color: #34495e;
+            margin-bottom: 30px;
+        }
+
+        /* Estilos del slider */
+        .slider {
+            width: 80%;
+            cursor: pointer;
+        }
+
+        .volver { 
+            display: block; 
+            text-align: center;
+            margin-top: 40px; 
+            color: #2980b9; 
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="caja-personalizada">
+        <h2>Control de Sistema</h2>
+        
+        <p>Este texto se encuentra posicionado exactamente en el centro de la caja, cumpliendo con los requerimientos del diseño.</p>
+        
+        <input type="range" min="0" max="100" value="50" class="slider" id="miSlider">
+        <p><small>Desliza para ajustar</small></p>
+    </div>
+
+    <a href="index.html" class="volver">← Volver al menú</a>
+
+</body>
+</html>

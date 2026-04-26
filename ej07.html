@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7: Diseño de Navegación</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #ecf0f1; 
+        }
+        
+        /* Estilos de la barra de navegación horizontal */
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center; /* Centra los enlaces */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-align: center;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        /* Cambia de color al pasar el ratón por encima */
+        nav a:hover {
+            background-color: #34495e;
+            color: #f1c40f;
+        }
+
+        /* Cambia de color EXACTAMENTE cuando se le hace clic (requisito de la tarea) */
+        nav a:active {
+            background-color: #e74c3c;
+            color: white;
+        }
+
+        /* Contenido simulado para que los enlaces internos bajen hacia las secciones */
+        .contenido { padding: 40px; text-align: center; color: #333; }
+        
+        section {
+            margin: 80px auto;
+            padding: 50px;
+            max-width: 700px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .volver { display: block; margin-top: 40px; text-align: center; color: #2980b9; font-weight: bold; text-decoration: none;}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#perfil">Perfil Profesional</a>
+        <a href="#pasiones">Pasiones e Intereses</a>
+        
+        <a href="https://www.linkedin.com" target="_blank">Mi LinkedIn</a>
+    </nav>
+
+    <div class="contenido">
+        <h1>Navegación Interactiva</h1>
+        <p>Haz clic en los enlaces de la barra superior. Verás cómo cambian de color rojo al presionarlos y la página bajará automáticamente a cada sección.</p>
+
+        <section id="perfil">
+            <h2>Perfil Profesional</h2>
+            <p>Sección detallando la experiencia laboral como líder de cuadrillas...</p>
+        </section>
+
+        <section id="pasiones">
+            <h2>Pasiones e Intereses</h2>
+            <p>Sección detallando el desarrollo en Godot Engine y bases de datos...</p>
+        </section>
+
+        <a href="index.html" class="volver">← Volver al menú</a>
+    </div>
+
+</body>
+</html>
